@@ -6,6 +6,8 @@ New folder is a short narrative horor game where you go through someone's comput
 
 I worked on a bit here and there but the main things I made were a glitch system and the media player.
 
+Nominated and won [Swedish Game Awards 2025](https://www.swedishgameawards.se/nominees-2025) in the category "best outside of the box"
+
 Developed: *November 2024 - June 2025*  
 Engine: Unity   
 Language: c#    
