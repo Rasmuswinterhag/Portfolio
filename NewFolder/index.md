@@ -7,11 +7,13 @@
 <img src="Images\Banner.png" width="100%"/>
 
 [Itch Page](https://yrgo-game-creator.itch.io/new-folder)  
+[Steam page](https://store.steampowered.com/app/4159130/New_Folder/)  
 
 Worked as **Programmer**  
-*2024 november - 2025 June*   
+*November 2024 - May 2026*  
 Language: c#    
 Nominated and won [Swedish Game Awards 2025](https://www.swedishgameawards.se/nominees-2025) in the category "best outside of the box"
+We have released new folder on [steam](https://store.steampowered.com/app/4159130/New_Folder/) 29th of may 2026.
 
 ---
 
