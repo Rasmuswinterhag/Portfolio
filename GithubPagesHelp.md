@@ -42,3 +42,7 @@ Table of images
     <td><img src="ExampleImage.png"/></td>
   </tr>
 </table>
+
+https://www.pluralsight.com/resources/blog/guides/working-tables-github-markdown
+
+https://github.com/pages-themes
