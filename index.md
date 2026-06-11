@@ -4,11 +4,12 @@
 
 New folder is a short narrative horor game where you go through someone's computer and strange things starts to happen.
 
-I worked on a bit here and there but the main things I made were a glitch system and the media player.
+I worked on a bit here and there but the main things I made were a glitch system and the media player and contributed to crushing bugs.
 
-Nominated and won [Swedish Game Awards 2025](https://www.swedishgameawards.se/nominees-2025) in the category "best outside of the box"
+Nominated and won [Swedish Game Awards 2025](https://www.swedishgameawards.se/nominees-2025) in the category "best outside of the box".  
+We have released New Folder on [steam](https://store.steampowered.com/app/4159130/New_Folder/)!
 
-Developed: *November 2024 - June 2025*  
+Developed: *November 2024 - May 2026*  
 Engine: Unity   
 Language: c#    
 Genré: Story, Mystery, Puzzle, Horror   
