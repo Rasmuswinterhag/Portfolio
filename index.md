@@ -2,7 +2,7 @@
 
 ## [***New Folder***](NewFolder#) ← Click here for more info!
 
-New folder is a short narrative horor game where you go through someone's computer and strange things starts to happen.
+New folder is a short narrative horor puzzle game where you go through someone's computer and strange things starts to happen.
 
 I worked on a bit here and there but the main things I made were a glitch system and the media player and contributed to crushing bugs.
 
